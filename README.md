@@ -25,6 +25,34 @@ Once installed, the spreadsheet gets a **Zomato Merger** menu:
 | Create Restaurant Analysis | Builds the top-restaurant analysis |
 | Refresh Analysis KPIs | Manual fallback to recompute the analysis KPIs |
 
+## Screenshots
+
+*(Add your screenshots to an `images/` folder in this repo, then update the links below.)*
+
+### Merger Sidebar
+
+![Merger Sidebar](images/merger-sidebar.png)
+
+*Select a Drive folder, pick source files and columns, and merge into a new or existing spreadsheet.*
+
+### Management Dashboard
+
+![Dashboard KPIs](images/dashboard.png)
+
+*KPI cards (Total Orders, Revenue, AOV, Average Rating, Cancellation Rate) with Year / Status / City / Restaurant breakdowns and charts.*
+
+### Data Quality Report
+
+![Data Quality Report](images/data-quality-report.png)
+
+*Per-column profiling: empty %, unique values, duplicates, and inferred data types.*
+
+### Interactive Analysis
+
+![Interactive Analysis](images/interactive-analysis.png)
+
+*Filter KPIs by Year, City, Order Status, and Source File — results refresh automatically via the onEdit trigger.*
+
 ## Prerequisites
 
 * A Google account with access to the source files in Google Drive.
